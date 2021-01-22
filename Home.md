@@ -33,10 +33,32 @@ A Automatic chocolate sorting machine sorts the chocolates according to their re
 Design a automatic chocolate sorting machine, which is able to do accurate hygenic process .It should be portable and user friendly .
 
 ## Identify constraints
-|Sl.no|Constraint|
+|Sl.no|constraints|
+|---|-----|
+|1|Machine should be less weighted|
+|2|machine should work for atleast 5 hours continuously|
+|3|it must be made of non toxic material|
+|4|cost of the machine should be within 3000/-|
+|5|machine should be durable for 2 to 3 uses|
+
+## Problem Definition version 1.2:-
+design automatic chocolate sorting machine which is able to do accurate and hygienic sorting process .It should be portable and user friendly. Machine should be able to sort at least 50 chocolate according to their respective sizes.Budget to build should not exceed Rs3000/- and it should work three hours continuous.
+
+
+## Identify Functions
+|Sl.no|Functions|
 |-----|-----|
-|1|machine should be less weighted|
-|
+|1|Machine should hold container|
+|2|check the availability of chocolate|
+|3|sense the chocolate|
+|4|move chocolate to  respective container section|
+|5|store the chocolate|
+|6|sense the chocolate based on its size|
+|7|indicate the process completion|
+
+## Problem Definition version 1.3:-
+Design automatic chocolate sorting machine which should hold container and check the availability of chocolate and it should sense the chocolate .it should move the chocolate to the respective container section.machine should store the chocolate.
+It should sense the chocolate based on its size and should indicate the process completion.
 
 
 
