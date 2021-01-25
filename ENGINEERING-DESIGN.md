@@ -1,1 +1,0 @@
-![FUNCTION TREE](https://user-images.githubusercontent.com/77373041/105479173-293dd780-5cca-11eb-8bb8-494ba015f641.jpg)
