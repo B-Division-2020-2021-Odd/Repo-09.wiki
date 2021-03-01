@@ -65,6 +65,9 @@ The best idea selected is IDEA 2
 |4.Cost|+||
 |5.Portability|0||
 
+# Final sketch
+
+
 
 
 
