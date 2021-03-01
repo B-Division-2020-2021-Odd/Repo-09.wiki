@@ -66,6 +66,7 @@ The best idea selected is IDEA 2
 |5.Portability|0||
 
 # Final sketch
+ ![final design sketch](https://user-images.githubusercontent.com/76907296/109470638-b75d6880-7a95-11eb-8067-b10171e611b1.jpg)
 
 
 
