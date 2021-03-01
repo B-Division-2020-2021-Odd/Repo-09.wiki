@@ -17,8 +17,7 @@
 ![Function Cluster](https://user-images.githubusercontent.com/76907296/105946472-594ff680-608d-11eb-9a04-5f0799911d67.png)
 
 # 3.4 Morphological Chart
-![Screenshot (9)](https://user-images.githubusercontent.com/77373041/106387016-c650ec80-63fd-11eb-8756-d5ab80c8e230.png)
-
+![](https://user-images.githubusercontent.com/77373041/109463585-487b1200-7a8b-11eb-8f21-bfb38a4ee4d2.png)
 # Concept Generation 
 Concept 1
 ![idea 1](https://user-images.githubusercontent.com/76907296/108940588-a23d9f80-7679-11eb-9042-df92be5d937e.jpg)
