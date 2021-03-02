@@ -28,6 +28,44 @@ SI.no|Objectives|weightage
 
 The best idea selected is IDEA 2
 
+Design Idea1
+|Objectives|Score given|Justification|
+|----------|-----------|-------------|
+|Safety|0||
+|Ease of use|0||
+|Use of standard parts|0||
+|Cost|0||
+
+Design Idea 2
+|Objectives|Score given|Justification|
+|----------|-----------|-------------|
+|Safety|-||
+|Ease of use|++||
+|precision of sensing|+||
+|Portability|0||
+|Cost|+||
+
+Design Idea 3
+|Objectives|Score given|Justification|
+|----------|-----------|-------------|
+|Safety|-||
+|Ease of use|-||
+|precision of sensing|+||
+|Portability|+||
+|Cost|0||
+
+
+Design Idea 4
+|Objectives|Score given|Justification|
+|----------|-----------|-------------|
+|Safety|-||
+|Ease of use|+||
+|precision of sensing|+||
+|Portability|0||
+|Cost|+||  
+
+
+
 
 # Final sketch
  ![final design sketch](https://user-images.githubusercontent.com/76907296/109470638-b75d6880-7a95-11eb-8067-b10171e611b1.jpg)
