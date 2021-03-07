@@ -40,9 +40,9 @@ Design Idea1
 Design Idea 2
 |Objectives|Score given|Justification|
 |----------|-----------|-------------|
-|Safety|-||
-|Ease of use|++||
-|precision of sensing|+||
+|Safety|-|the unstable single rod for first container make it less safe|
+|Ease of use|++|the complete design is is more easy to use|
+|precision of sensing|+|the position of sensors increase the chances of an chocolate movements based on size|
 |Portability|0||
 |Cost|+||
 
