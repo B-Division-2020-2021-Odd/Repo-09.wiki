@@ -53,17 +53,17 @@ Design Idea 3
 |Ease of use|-|the proudct will become quite heavy and the user has to manually turn the machine|
 |precision of sensing|+|IR sensors are used for precise sensing|
 |Portability|+||
-|Cost|0|here they use sensors and robotic arm increase the cost of machine|
+|Cost|0|here they use sensors and robotic arm and extra barriers increase the cost of machine|
 
 
 Design Idea 4
 |Objectives|Score given|Justification|
 |----------|-----------|-------------|
 |Safety|-||
-|Ease of use|+||
-|precision of sensing|+||
-|Portability|0||
-|Cost|+||  
+|Ease of use|+|sorting machine not too heavy so its user friendly|
+|precision of sensing|+|IR sensors are used for precision of sensing|
+|Portability|0|having base structure not makes it easily portable|
+|Cost|+|use of sensors and motors are not soo costly|  
 
 
 
