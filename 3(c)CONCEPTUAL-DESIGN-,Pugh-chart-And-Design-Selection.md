@@ -31,7 +31,7 @@ The best idea selected is IDEA 2
 Design Idea1
 |Objectives|Score given|Justification|
 |----------|-----------|-------------|
-|Safety|0|it doesn't have any pointededges,the battery used is of very low voltage,so it is safe to use|
+|Safety|0|it doesn't have any pointed edges,the battery used is of very low voltage,so it is safe to use|
 |Ease of use|0|sorting machine has a motor for its movement so the user can effortlessly operate it|
 |Use of standard parts|0|use sensors to find size of chocolate|
 |portability|0||
