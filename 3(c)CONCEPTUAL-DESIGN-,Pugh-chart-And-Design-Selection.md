@@ -44,16 +44,16 @@ Design Idea 2
 |Ease of use|++|the complete design is is more easy to use|
 |precision of sensing|+|the position of sensors increase the chances of an chocolate movements based on size|
 |Portability|0||
-|Cost|+||
+|Cost|+|less number of sensors make it cheaper|
 
 Design Idea 3
 |Objectives|Score given|Justification|
 |----------|-----------|-------------|
-|Safety|-||
-|Ease of use|-||
-|precision of sensing|+||
+|Safety|-|the physical barriers may hurt the user in case of geeting stuck up|
+|Ease of use|-|the proudct will become quite heavy and the user has to manually turn the machine|
+|precision of sensing|+|IR sensors are used for precise sensing|
 |Portability|+||
-|Cost|0||
+|Cost|0|here they use sensors and robotic arm increase the cost of machine|
 
 
 Design Idea 4
