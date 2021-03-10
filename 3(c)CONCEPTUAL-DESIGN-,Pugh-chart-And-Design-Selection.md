@@ -34,7 +34,7 @@ Design Idea1
 |Safety|0|it doesn't have any pointed edges,the battery used is of very low voltage,so it is safe to use|
 |Ease of use|0|sorting machine has a motor for its movement so the user can effortlessly operate it|
 |precision of sensing|0|use sensors to find size of chocolate|
-|portability|0||
+|portability|0|machine is easy to handle and not too heavy and portable one|
 |Cost|0|the sensors and the motors are all chosen such that the cost is minimal|
 
 Design Idea 2
