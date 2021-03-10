@@ -1,7 +1,7 @@
 
 |SL.NO|PART NAME |MATERIAL USED|SPECIFICATIONS OF THE PART |QUANTITY REQUIRED|FABRICATION PROCESS |
 |------|----------|-------------|---------------------------|-----------------|----------------|
-|1|Resorvoir|Acrylic Sheet|Tough high,strength(20*20*30)cm|1|Cutting and Bending|
+|1|Base|Acrylic Sheet|Tough high,strength(20*20*30)cm|1|Cutting and Bending|
 |2|Container(BIG)|Acrylic Sheet|(10*8)cm|1|Cutting and Bending|
 |3|Container(SMALL)|Acrylic sheet|(7*6)cm|3|Cutting and Bending|
 |4|Conveyor Belt|Rubber sheet|25cm long ,6cm width|1|Stitching | 
