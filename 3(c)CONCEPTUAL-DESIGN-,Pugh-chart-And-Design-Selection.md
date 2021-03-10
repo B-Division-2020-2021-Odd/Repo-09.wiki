@@ -43,7 +43,7 @@ Design Idea 2
 |Safety|-|the unstable single rod for first container make it less safe|
 |Ease of use|++|the complete design is is more easy to use|
 |precision of sensing|+|the position of sensors increase the chances of an chocolate movements based on size|
-|Portability|0||
+|Portability|0|its not heavy to carry and its portable one|
 |Cost|+|less number of sensors make it cheaper|
 
 Design Idea 3
@@ -52,7 +52,7 @@ Design Idea 3
 |Safety|-|the physical barriers may hurt the user in case of geeting stuck up|
 |Ease of use|-|the proudct will become quite heavy and the user has to manually turn the machine|
 |precision of sensing|+|IR sensors are used for precise sensing|
-|Portability|+||
+|Portability|+|easy to handle and portable one|
 |Cost|0|here they use sensors and robotic arm and extra barriers increase the cost of machine|
 
 
