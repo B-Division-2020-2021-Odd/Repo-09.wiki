@@ -2,12 +2,12 @@
  |Sl.no|Functions|
  |-----|-----|
  |1|Machine should hold container|
- |2|check the availability of chocolate|
- |3|sense the chocolate|
- |4|move chocolate to  respective container section|
-|5|store the chocolate|
-|6|sense the chocolate based on its size|
-|7|indicate the process completion|
+ |2|Check the availability of chocolate|
+ |3|Sense the chocolate|
+ |4|Move chocolate to  respective container section|
+|5|Store the chocolate|
+|6|Sense the chocolate based on its size|
+|7|Indicate the process completion|
 
 
 # 3.2 Function Tree
