@@ -1,9 +1,9 @@
 # Objectives:
-## 1.safety
-## 2.Ease of use
-## 3.precision of sensing
-## 4.cost
-## 5.portability
+###  1.safety
+### 2.Ease of use
+### 3precision of sensing
+### 4.cost
+### 5.portability
 
 # Assigning weights to the objectives.
 SI.no|Objectives|weightage
