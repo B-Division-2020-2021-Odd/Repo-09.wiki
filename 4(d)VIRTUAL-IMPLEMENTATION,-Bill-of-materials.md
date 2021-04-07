@@ -5,7 +5,7 @@
 |2|Container(BIG)|Acrylic Sheet|(10*8)cm|1|Cutting and Bending|
 |3|Container(SMALL)|Acrylic sheet|(7*6)cm|3|Cutting and Bending|
 |4|Conveyor Belt|Rubber sheet|25cm long ,6cm width|1|Stitching | 
-|5|DC gear motor|-|12V,500rpm   |1|-|
+|5|DC gear motor|-|12V,60rpm   |1|-|
 |6|Servo Motor|-|9g ,650mA ,270 degree|3|-|
 |7|Micro controller|Aurdino mega|AT 2560|1|-|
 |8|Sensors|IR sensor|-|1|-|
