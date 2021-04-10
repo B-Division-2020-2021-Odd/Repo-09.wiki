@@ -12,6 +12,7 @@
 
 ## MOTOR SIZING
 F=m*u
+
 T=F*r*1.5
 
 After calculation we need DCmotor of 60 rpm
