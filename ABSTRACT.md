@@ -1,0 +1,3 @@
+# OVERVIEW
+This paper presents a project on "chocolate sorting machine". The main objective of our project is to launch new technology application in society. The implementation of Arduino  based sorting machine helps to differentiate chocolate based on size. this chocolate sorting machine reduces the time effort of human being. its useful from small scale industrial to large scale industry.   
+   Its automatic sorting machine which is portable. it contains DC motor for the movement of conveyor, and also contain IR sensor it sense the chocolate according to size and servo motor helps in sorting chocolate.at the end they collected in different container based on their different sizes.
