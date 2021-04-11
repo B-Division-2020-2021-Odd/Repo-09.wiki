@@ -12,11 +12,13 @@
 
 ## MOTOR SIZING
 F=m*u
+F=60*0.4=24*10^-3
 
 T=F*r*1.5
-
-After calculation we need DCmotor of 60 rpm
-
+ =24*6*1.5*10^-3
+ =.002 g/cm
+Torque in kg-cm at 12V is 2
+Therefore After calculation we need DCmotor of 60 rpm
 
 ## BATTERY SIZING
 |COMPONENTS|STALL CURRENT |VOLTAGE|
